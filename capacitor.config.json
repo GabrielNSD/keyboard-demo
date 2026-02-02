@@ -1,0 +1,13 @@
+{
+  "appId": "com.example.app",
+  "appName": "keyboard-demo",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    },
+    "Keyboard": {
+      "resize": "Native"
+    }
+  }
+}
